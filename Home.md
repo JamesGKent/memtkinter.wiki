@@ -10,3 +10,12 @@ etc.
 
 ## Requirements
 memtkinter only depends on [pysettings](https://github.com/JamesGKent/pysettings) and the tkinter library that is shipped with CPython.
+
+## how do memtkinter widgets differ to tkinter widgets?
+for the most part the widgets are the same as the standard widgets but with a settings object, this object can have new attributes attached to it to save and recall settings.
+There are also some custom widgets in this library:
+* CollapsibleFrame
+* CollapsibleScrolledFrame
+* ColourButton
+* LiveLogger
+* ScrolledFrame
