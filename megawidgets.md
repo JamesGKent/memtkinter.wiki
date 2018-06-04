@@ -24,3 +24,6 @@ A simple colour picker button, both represents the selected colour using the bac
 # LiveLogger
 a logging widget, by default all data directed at sys.stdout (print) and sys.stderr (exceptions) are coppied into the text widget. this is hidden by default, when an error occurs a message box will ask the user if it should be displayed.
 additional data can be sent to the logger with custom text config (colour, size etc)
+
+# LogText
+a logging widget, keeps track of the current view, if scrolled to end then will scroll with new content as it is added, otherwise will stay at the current viewpoint.
