@@ -10,7 +10,6 @@
   * [LogText](megawidgets#logtext)
   * [ScrolledFrame](megawidgets#scrolledframe)
 * [mixins](mixins)
+  * [Debounce](mixins#debounce)
   * [MultiWidgetScrollbar](mixins#multiwidgetscrollbar)
   * [MultiColumnListboxScrollbar](mixins#multicolumnlistboxscrollbar)
-* [enhancements](enhancements)
-  * [Debounce](enhancements#debounce)
