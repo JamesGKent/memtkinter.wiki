@@ -16,6 +16,7 @@ non keyboard events are left untouched (behave as they would have without this c
 
 ## MultiWidgetScrollbar
 Is a class to allow a single scrollbar to scroll multiple widgets together
+It's not truly a mixin.  
 To use simply create an instance of the scrollbar:
 `sb = MultiWidgetScrollbar(..., orient=tk.Vertical)`
 then add all the relevant widgets to it:
@@ -24,7 +25,8 @@ then add all the relevant widgets to it:
 only scroll-able widgets can be added such as the canvas or listbox widgets.
 
 ## MultiColumnListboxScrollbar
-This is a further specialization of the MultiWidgetScrollbar class that also keeps the selection in sync between listboxes. to add listboxes we instead use the method:
+This is a further specialization of the MultiWidgetScrollbar class that also keeps the selection in sync between listboxes. It's not truly a mixin.  
+To add listboxes we instead use the method:
 `sb.add_listbox(lb)'
 
 This works with all the selection modes available on the listbox.
